@@ -1,18 +1,19 @@
-Welcome to the Group-4-AR-Classroom-finder-project wiki!
-Home — main page with navigation links
+# Welcome to the Group-4-AR-Classroom-finder-project Wiki
 
+Welcome to the official wiki for the **Group-4 AR Classroom Finder Project**. Explore the documentation below to understand our system design, features, and project scope.
 
+---
 
-User Stories
+## 📍 Navigation
 
+* **[User Stories](User-Stories)**  
+  Key user requirements, target audience personas, and primary feature expectations driving the application design.
 
+* **[Architecture](Architecture)**  
+  High-level system design, component diagrams, augmented reality (AR) SDK integration, and technical stack specifications.
 
-Architecture
+* **[Data & Content](Data-&-Content)**  
+  Spatial coordinates, building layout maps, search indexing, and content management workflows.
 
-
-
-Data & Content
-
-
-
-Risks & Constraints
+* **[Risks & Constraints](Risks-&-Constraints)**  
+  Technical limitations, hardware dependencies, environmental constraints, and risk mitigation strategies.
