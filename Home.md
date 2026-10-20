@@ -4,7 +4,7 @@ Welcome! This page helps you find your way around our project documentation.
 
 ---
 
-## 📍 Links & Info
+##  Links & Info
 
 - **User Stories**  
   https://github.com/Ryan13372/Group-4-AR-Classroom-finder-project/blob/main/Docs/Design/user-stories.md
@@ -19,5 +19,5 @@ Welcome! This page helps you find your way around our project documentation.
   Building maps, classroom numbers, and room location info.
 
 - **Risks & Constraints**  
-  https://github.com/Ryan13372/Group-4-AR-Classroom-finder-project/blob/main/Docs/Design/Risks-and-Constraints.md  
+  https://github.com/Ryan13372/Group-4-AR-Classroom-finder-project/blob/main/Docs/Design/Risk-Constraints.md
   App limits, potential problems, and technical rules.
