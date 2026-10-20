@@ -9,7 +9,7 @@ Welcome to the official wiki for the **Group-4 AR Classroom Finder Project**. Ex
 * **[User Stories](User-Stories)**  
   Key user requirements, target audience personas, and primary feature expectations driving the application design.
 
-* **[Architecture](Architecture)**  
+* **[Architecture](Docs/Design/Architecture.md)**  
   High-level system design, component diagrams, augmented reality (AR) SDK integration, and technical stack specifications.
 
 * **[Data & Content](Data-&-Content)**  
