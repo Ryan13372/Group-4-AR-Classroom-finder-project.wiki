@@ -9,7 +9,7 @@ Welcome! This page helps you find your way around our project documentation.
 * **[User Stories](User-Stories)**  
   What users need and how they will use the app.
 
-* **[Architecture](Docs/Design/Architecture.md)**  
+* **https://github.com/Ryan13372/Group-4-AR-Classroom-finder-project/blob/main/Docs/Design/Architecture.md**  
   How the app works, how it uses AR, and how it's built.
 
 * **[Data & Content](Data-&-Content)**  
