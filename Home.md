@@ -4,8 +4,9 @@ Welcome! This page helps you find your way around our project documentation.
 
 ---
 
-##  Links & Info
+## Design (jump to sections)
 
-Link to Design:
-
-https://github.com/Ryan13372/Group-4-AR-Classroom-finder-project/wiki/Design
+- [User Stories & Acceptance](./Design#user-stories--acceptance)
+- [Architecture & Components](./Design#architecture--components)
+- [Data & Content](./Design#data--content)
+- [Risks & Constraints](./Design#risks--constraints) 
