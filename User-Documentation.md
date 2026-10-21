@@ -22,7 +22,7 @@ The **AR Classroom Finder** is designed to help students, faculty, and campus vi
 
 * **Operating System:** Operating System: Any modern Android or Apple smartphone with AR support.
 * **Camera Permissions:** Camera access is required to render the augmented reality arrows.
-* **Location & Sensors:** Location services, gyroscope, and accelerometer must be enabled for precise indoor tracking.
+* **Location & Sensors:** Location services must be enabled for precise indoor tracking.
 
 ---
 
