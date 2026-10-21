@@ -4,13 +4,13 @@ Welcome to the User Guide for the **AR Classroom Finder**. This document provide
 
 ---
 
-## 📱 App Overview
+##  App Overview
 
 The **AR Classroom Finder** is designed to help students, faculty, and campus visitors navigate indoor university buildings with ease. By combining camera input with Augmented Reality (AR) visual overlays, the app eliminates the confusion of complex floor plans and guides you directly to your target classroom.
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Quick Room Search:** Search for any room or lecture hall by entering its room number.
 * **AR Navigation Arrows:** Step-by-step 3D arrows anchored in real-time over your camera feed to guide you down hallways and around turns.
@@ -18,7 +18,7 @@ The **AR Classroom Finder** is designed to help students, faculty, and campus vi
 
 ---
 
-## 🛠️ System Requirements & Prerequisites
+##  System Requirements & Prerequisites
 
 * **Operating System:** Operating System: Any modern Android or Apple smartphone with AR support.
 * **Camera Permissions:** Camera access is required to render the augmented reality arrows.
@@ -26,7 +26,7 @@ The **AR Classroom Finder** is designed to help students, faculty, and campus vi
 
 ---
 
-## 📖 How to Use the App
+##  How to Use the App
 
 ### Step 1: Launch & Grant Permissions
 1. Open the **AR Classroom Finder** app on your mobile device.
@@ -48,7 +48,7 @@ The **AR Classroom Finder** is designed to help students, faculty, and campus vi
 
 ---
 
-## ❓ Frequently Asked Questions (FAQ) & Troubleshooting
+##  Frequently Asked Questions (FAQ) & Troubleshooting
 
 * **Q: Why are the arrows drifting or inaccurate?**
   * **A:** Ensure your area is well-lit and move your camera slowly left and right so the camera can calibrate with your surroundings.
