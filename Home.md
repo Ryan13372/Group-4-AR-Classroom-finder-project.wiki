@@ -4,7 +4,7 @@ Welcome! This page helps you find your way around our project documentation.[cit
 
 ---
 
-## Design (jump to sections)[cite: 3]
+## Design
 
 - [User Stories & Acceptance](./Design#user-stories--acceptance)
 - [Architecture & Components](./Design#architecture--components)
