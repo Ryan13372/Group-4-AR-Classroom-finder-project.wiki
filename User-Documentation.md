@@ -20,7 +20,7 @@ The **AR Classroom Finder** is designed to help students, faculty, and campus vi
 
 ## 🛠️ System Requirements & Prerequisites
 
-* **Operating System:** Android 7.0+ / iOS 11.0+ (AR Kit / AR Core compatible device).
+* **Operating System:** Operating System: Any modern Android or Apple smartphone with AR support.
 * **Camera Permissions:** Camera access is required to render the augmented reality arrows.
 * **Location & Sensors:** Location services, gyroscope, and accelerometer must be enabled for precise indoor tracking.
 
@@ -34,7 +34,7 @@ The **AR Classroom Finder** is designed to help students, faculty, and campus vi
 
 ### Step 2: Search for a Room
 1. On the main home screen, tap the search bar.
-2. Type in your desired room code or number (e.g., `A101`, `CS-204`).
+2. Type in your desired room code or number (e.g., `MK4000`, `Mk4050`).
 3. Select your destination from the dropdown suggestions or press **Search**.
 
 ### Step 3: Follow the AR Directions
