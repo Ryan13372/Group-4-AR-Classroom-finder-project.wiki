@@ -6,10 +6,10 @@ Welcome! This page helps you find your way around our project documentation.[cit
 
 ## Design (jump to sections)[cite: 3]
 
-- [User Stories & Acceptance](./Design#user-stories--acceptance)[cite: 3]
-- [Architecture & Components](./Design#architecture--components)[cite: 3]
-- [Data & Content](./Design#data--content)[cite: 3]
-- [Risks & Constraints](./Design#risks--constraints)[cite: 3]  
+- [User Stories & Acceptance](./Design#user-stories--acceptance)
+- [Architecture & Components](./Design#architecture--components)
+- [Data & Content](./Design#data--content)
+- [Risks & Constraints](./Design#risks--constraints)
 
 ### Final Documentation
 * [[User Documentation]]
