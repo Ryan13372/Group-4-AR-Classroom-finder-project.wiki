@@ -4,7 +4,7 @@ This guide explains how to keep the **AR Classroom Finder** app running smoothly
 
 ---
 
-## 🛠️ Keeping the App Running
+##  Keeping the App Running
 
 To keep the app working well, developers should check on these things regularly:
 
@@ -14,7 +14,7 @@ To keep the app working well, developers should check on these things regularly:
 
 ---
 
-## 🐞 Basic Troubleshooting & Bug Fixes
+##  Basic Troubleshooting & Bug Fixes
 
 Here is how to handle common problems when maintaining the app:
 
@@ -24,6 +24,6 @@ Here is how to handle common problems when maintaining the app:
 
 ---
 
-## 🔒 Backups & Safety
+##  Backups & Safety
 
 * **Version Control:** Always save and back up code changes using GitHub branches before publishing updates to the main app.
