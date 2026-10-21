@@ -4,13 +4,13 @@ Welcome to the Developer Guide for **AR Classroom Finder**. This document gives 
 
 ---
 
-## 🎯 High-Level Purpose
+##  High-Level Purpose
 
 The core goal of this app is to take indoor navigation data (map routes and room coordinates) and overlay it onto a live camera feed using Augmented Reality (AR). This helps users visualize real-time directions on their phone screen.
 
 ---
 
-## 🧠 System Overview & Architecture
+##  System Overview & Architecture
 
 The app is built around three primary systems working together:
 
@@ -25,7 +25,7 @@ The app is built around three primary systems working together:
 
 ---
 
-## 💡 Key Development Guidelines
+##  Key Development Guidelines
 
 * **Code Organization:** Keep UI elements, helper functions, and AR logic separated into distinct folders for clean maintenance.
 * **Performance First:** AR rendering can be resource-heavy. Ensure camera streams and 3D overlays run smoothly without draining device battery excessively.
