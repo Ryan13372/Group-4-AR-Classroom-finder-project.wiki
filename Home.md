@@ -15,5 +15,5 @@ Welcome! This page helps you find your way around our project documentation.
 - [Working Agreements](./Working-Agreements)
 
 ## Final Documentation
-- [Maintenance Documentation]
+- [Maintenance Documentation](./Maintenance Documentation)
 - [User Documentation]
