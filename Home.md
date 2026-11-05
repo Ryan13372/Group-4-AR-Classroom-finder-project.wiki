@@ -13,3 +13,7 @@ Welcome! This page helps you find your way around our project documentation.
 ## Team Norms & Process
 
 - [Working Agreements](./Working-Agreements)
+
+## Final Documentation
+- [Maintenance Documentation]
+- [User Documentation]
