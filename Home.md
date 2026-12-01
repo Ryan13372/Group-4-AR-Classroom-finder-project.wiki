@@ -19,3 +19,6 @@ Welcome! This page helps you find your way around our project documentation.
 - [Maintenance Documentation](./Maintenance-Documentation)
 - [User Documentation](./User-Documentation)
 - [Developer Documentation](./Developer-Documentation)
+
+## References & Citations
+York University. (n.d.). York University | Toronto, Canada. https://www.yorku.ca/
